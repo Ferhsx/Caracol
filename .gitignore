@@ -1,0 +1,31 @@
+# --- CLion e IDEs da JetBrains ---
+.idea/
+cmake-build-*/
+*.i
+*.s
+
+# --- Arquivos gerados pelo compilador (MSVC / GCC / Clang) ---
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.exp
+
+# --- Arquivos de Build do CMake ---
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+CMakeUserPresets.json
+cmake-build-debug
+
+# --- Arquivos temporários e de execução do Caracol ---
+# Ignora o script bat que deleta o executável na autodestruição
+adeus.bat
+
+# --- Arquivos do sistema operacional ---
+Thumbs.db
+Desktop.ini
