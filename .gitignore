@@ -21,6 +21,7 @@ Makefile
 cmake_install.cmake
 CMakeUserPresets.json
 cmake-build-debug
+cmake-build-release
 
 # --- Arquivos temporários e de execução do Caracol ---
 # Ignora o script bat que deleta o executável na autodestruição

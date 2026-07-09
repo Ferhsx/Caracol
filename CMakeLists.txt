@@ -10,5 +10,12 @@ add_executable(Caracol WIN32 main.c resources.rc)
 target_link_libraries(Caracol user32 gdi32 advapi32 shell32)
 # Nota: Adicionado shell32 porque seu código usa ShellExecute na Autodestruicao
 
-# Não há necessidade de copiar o .bmp para o BINARY_DIR se ele for embutido via .rc,
-# contanto que o caracol.bmp esteja na mesma pasta que o resources.rc na hora de buildar.
+if(MSVC)
+    set(CompilerFlags
+            CMAKE_C_FLAGS
+            CMAKE_C_FLAGS_RELEASE
+    )
+    foreach(CompilerFlag ${CompilerFlags})
+        string(REPLACE "/MD" "/MT" ${CompilerFlag} "${${CompilerFlag}}")
+    endforeach()
+endif()
